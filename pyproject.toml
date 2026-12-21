@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compta-fr-toolkit"
+version = "0.1.0"
+description = "Dependency-free tools for French accounting education and data quality"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Bastien FALEMPIN"}]
+keywords = ["accounting", "fec", "depreciation", "france"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+[project.scripts]
+compta-fr = "compta_fr.__main__:main"
+[tool.setuptools.packages.find]
+where = ["src"]
